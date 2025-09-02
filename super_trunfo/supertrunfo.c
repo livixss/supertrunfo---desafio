@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 int cartaVencedora(int comp) {
-    // Retorna 1 se comp == 1, ou 2 se comp == 0
     return comp * 1 + (1 - comp) * 2;
 }
 
@@ -134,3 +133,4 @@ int main(){
 
     return 0;
 }
+
